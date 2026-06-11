@@ -1,0 +1,24 @@
+# Directorio local de Terraform (plugins, módulos, etc.)
+.terraform/
+
+# Archivos de estado
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Archivos de crash log
+crash.log
+crash.*.log
+
+# Archivos de override
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Archivos de configuración de CLI de Terraform
+.terraformrc
+terraform.rc
+
+# Archivos de bloqueo (opcional, si prefieres no versionarlos)
+.terraform.lock.hcl
